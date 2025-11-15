@@ -1,0 +1,167 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 0;
+}
+
+.container div {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.container li {
+  font-weight: bold;
+  font-size: 1.6rem;
+}
+
+.container .logo {
+  padding: 6px 12px;
+  border: 1px solid black;
+  border-radius: 50px;
+  background-color: gray;
+}
+h1 {
+  margin-left: 80px;
+  margin-top: 30px;
+  font-size: 3rem;
+}
+
+p {
+  margin-left: 90px;
+  font-size: 1.1rem;
+}
+
+input[type="text"] {
+  
+  margin-left: 80px;
+  padding: 10px;
+  width: 300px;
+}
+
+button {
+  /* display: block; */
+  /* margin: 10px auto; */
+  padding: 10px 20px;
+  font-size: 1rem;
+  /* border: none; */
+  border-radius: 40px;
+  /* cursor: pointer; */
+  border: 1px solid black;
+}
+.navber {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.navber div {
+  margin: 10px;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+  border-radius: 8px;
+}
+.me {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  padding: 20px;
+}
+
+.me .flex,
+.me .div3 {
+  width: 45%;
+  min-width: 300px;
+}
+.css {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin: 60px 0;
+  padding: 20px;
+}
+
+.css div {
+  margin: 10px;
+  min-width: 250px;
+}
+@media screen and (max-width: 400px) {
+  .container {
+    padding: 0;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  input[type="text"] {
+    width: 80%;
+  }
+
+  button {
+    width: 60%;
+  }
+
+  .navber {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .me {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .me .flex,
+  .me .div3 {
+    width: 90%;
+    /* border: 1psx solid black; */
+  } 
+
+  .css {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+@media screen and (min-width: 480px) and (max-width: 700px) {
+  .container {
+    flex-wrap: wrap;
+    padding: 0px 0px;
+  }
+
+  .navber {
+    flex-wrap: wrap;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .me {
+    flex-wrap: wrap;
+  }
+
+  .me .flex,
+  .me .div3 {
+    width: 80%;
+  }
+
+  .css {
+    flex-wrap: wrap;
+  }
+}
+

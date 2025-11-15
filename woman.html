@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Aap Ki Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #111;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(to right, #333, #555);
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        nav {
+            background-color: #222;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 0;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 15px 25px;
+            color: white;
+            text-decoration: none;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        nav ul li a:hover {
+            background-color: #444;
+            transform: translateY(-2px);
+        }
+
+        .content {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .content h1,h4 {
+            background-color: yellow;
+            color: black;
+            display: inline-block;
+            padding: 10px 30px;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            box-shadow: 6px 0px 0px 5px wheat;
+        }
+
+        .home {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 15px;
+            padding: 30px;
+        }
+
+        .home img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 2px solid #fff;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .home img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+        }
+
+        footer {
+            background-color: #222;
+            color: #ccc;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 0.9rem;
+        }
+
+        .by-now {
+            border: none;
+            outline: none;
+            padding: 6px 12px;
+            border-radius: 50px;
+            background-color: white;
+            color: black;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+            nav ul {
+                flex-direction: column;
+            }
+
+            .content h2 {
+                width: auto;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Salman Appearls</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="kids.html">Kids</a></li>
+            <li><a href="man.html">Man</a></li>
+            <li><a href="woman.html">Woman</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h1>F&N</h1><br>
+        <h4>W E A R S</h4>
+    </div>
+
+    <div class="home">
+        <div>
+            <img src="21.p.jfif" alt="logo">
+            <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+        </div>
+        <div>
+            <img src="22.p.jfif" alt="logo">
+            <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+        </div>
+        <div>
+            <img src="23.p.jfif" alt="logo">
+            <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+        </div>
+        <div>
+            <img src="25.p.jfif" alt="logo">
+            <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+        </div>
+        <div>
+            <img src="26.p.jfif" alt="logo">
+            <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+        </div>
+        <div>
+            <img src="27.p.jfif" alt="logo">
+            <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+        </div>
+        <div>
+            <img src="29.p.jfif" alt="logo">
+            <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+
+        </div>
+        <div>
+            <img src="29.p.jfif" alt="logo">
+            <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+        </div>
+        <div>
+            <img src="12.p.jfif" alt="logo">
+            <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+        </div>
+       <div>
+         <img src="14.p.jfif" alt="logo">
+          <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+       </div>
+       <div>
+        <img src="15.p.jfif" alt="logo">
+         <h2>Price: 3000 PKR</h2>
+            <button class="by-now" onclick="byed()">Buy Now</button>
+    </div>        
+        
+    </div>
+
+    <footer>
+        <p>  Aap Ki Website.</p>
+    </footer>
+
+
+<script>
+    function byed() {
+        var creditCard = prompt("Enter Credit Card Number: ");
+        if (creditCard.length == 16) {
+            alert("Payment Confirm, Thanks for Purchasing ✅");
+        }
+        else {
+            alert("Payment Decline, Please Enter Valid CC Number ❌");
+        }
+    }
+</script>
+</body>
+</html>
